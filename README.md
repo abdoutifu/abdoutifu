@@ -37,16 +37,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐼 Focus Companion</h3>
-      <p>A local-first student focus app with flexible timers, Study SOS flows, reflections, streaks, progress insights, and an optional focus-planning helper.</p>
-      <p><a href="https://yibu.benbada.com"><strong>See the showcase →</strong></a></p>
+      <h3>🐼 Yibu · Focus Companion</h3>
+      <p>A calm, local-first student focus app with flexible timers, Study SOS flows, reflections, streaks, progress insights, and an optional focus-planning helper.</p>
+      <p><a href="https://yibu.benbada.com"><strong>Explore the showcase →</strong></a></p>
       <p><code>Flutter</code> <code>Dart</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌱 Yibu</h3>
-      <p>The calm, friendly home for the focus companion — designed to make starting a study session feel a little easier.</p>
-      <p><a href="https://yibu.benbada.com"><strong>Explore yibu.benbada.com →</strong></a></p>
-      <p><code>Focus</code> <code>Study tools</code> <code>Flutter</code></p>
     </td>
   </tr>
 </table>
