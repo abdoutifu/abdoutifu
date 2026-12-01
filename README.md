@@ -104,7 +104,6 @@ If you’re working on a thoughtful product, a playful interface, or a challengi
 
 - 🌐 [Website](https://benbada.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/abdellatif-benbada-54aa2a39a/)
-- 🐙 [GitHub](https://github.com/abdoutifu)
 
 <div align="center">
   <sub>Built with curiosity, care, and a little bit of retro energy.</sub>
